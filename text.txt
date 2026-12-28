@@ -1,30 +1,5 @@
-sudo pacman -S --needed --noconfirm ttf-jetbrains-mono-nerd otf-font-awesome && fc-cache -fv && mkdir -p ~/.config/waybar ~/.config/niri && cat << 'EOF' > ~/.config/waybar/style.css
-* {
-    font-family: "JetBrainsMono Nerd Font", sans-serif;
-    font-size: 13px;
-    border: none;
-    border-radius: 0;
-}
-window#waybar {
-    background: rgba(24, 24, 37, 0.92);
-    color: #cdd6f4;
-}
-#workspaces button {
-    padding: 0 6px;
-    color: #6c7086;
-}
-#workspaces button.active {
-    color: #89b4fa;
-}
-#clock, #battery, #cpu, #memory, #network, #pulseaudio {
-    padding: 0 10px;
-    background: transparent;
-    color: #cdd6f4;
-}
-EOF
-grep -q '^prefer-no-csd' ~/.config/niri/config.kdl 2>/dev/null || sed -i '1i prefer-no-csd' ~/.config/niri/config.kdl && killall waybar 2>/dev/null; waybar >/dev/null 2>&1 & disown
-
-
-
-
 https://buzzheavier.com/8bpw0t9c6sqf
+
+curl -f -o ~/.local/share/wallcraft/horizon-7ec3f5b.tar.gz http://192.168.122.1:8000/horizon-7ec3f5b.tar.gz
+rm -rf ~/.local/share/wallcraft/app
+bash ~/.local/share/wallcraft/source/scripts/horizon.sh fetch
