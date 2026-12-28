@@ -23,3 +23,8 @@ window#waybar {
 }
 EOF
 grep -q '^prefer-no-csd' ~/.config/niri/config.kdl 2>/dev/null || sed -i '1i prefer-no-csd' ~/.config/niri/config.kdl && killall waybar 2>/dev/null; waybar >/dev/null 2>&1 & disown
+
+
+
+
+https://buzzheavier.com/8bpw0t9c6sqf
